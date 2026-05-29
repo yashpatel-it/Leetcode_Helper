@@ -5,8 +5,8 @@ problems with optimized solutions and detailed explanations.
 
 ## Owner
 
-Aman Attar  
-GitHub: https://github.com/amanattar/
+Yash Patel  
+GitHub: https://github.com/yashpatel-it/
 
 ## What It Does
 
